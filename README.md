@@ -1,16 +1,29 @@
-## Hi there 👋
+👋 Hi, I'm Al Rizwan S.A.
 
-<!--
-**alrizwan-cse/alrizwan-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer | B.E. Computer Science Engineering
 
-Here are some ideas to get you started:
+I am an aspiring software developer interested in building applications and learning modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Technical Skills
+
+- Programming: Python
+- Backend: .NET
+- Frontend: Angular, HTML, CSS
+- Database: SQL (add only if familiar)
+
+🎯 Career Objective
+
+To develop practical software solutions, improve my programming skills, and grow as a Software Developer.
+
+📌 Projects
+
+- Stock Management System
+- More projects coming soon!
+
+🤝 Connect With Me
+
+- LinkedIn: Coming Soon
+
+---
+
+⭐ Learning, Building and Growing Every Day!
